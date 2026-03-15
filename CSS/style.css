@@ -1,0 +1,25 @@
+body {
+	margin: 0; /* Remove default browser margin */
+}
+
+form {
+	text-align: center; /* Center text and inline elements inside the form */
+	position: absolute; /* Position element relative to the viewport */
+	top: 50%; /* Move element 50% from the top of the viewport */
+	left: 50%; /* Move element 50% from the left of the viewport */
+	transform: translate(
+		-50%,
+		-50%
+	); /* Shift element back by half its width and height to center it perfectly */
+	width: 20%; /* Set form width relative to the viewport */
+	height: 10%; /* Set form height relative to the viewport */
+}
+
+input {
+	padding: 0.3rem; /* Add inner spacing for better usability */
+}
+
+button {
+	padding: 0.3rem 0.6rem; /* Add inner spacing to button */
+	cursor: pointer; /* Show pointer cursor when hovering the button */
+}
